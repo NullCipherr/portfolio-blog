@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-04-27",
+  "posts": [
+    {
+      "slug": "mercury-server-zig-http11",
+      "title": "Mercury Server: arquitetura low-level de HTTP/1.1 em Zig",
+      "excerpt": "Como estruturar parser manual, workers fixos e métricas para reduzir incerteza operacional.",
+      "project": "Mercury Server",
+      "readingTime": "6 min",
+      "publishedAt": "2026-04-09",
+      "featured": true,
+      "tags": ["Zig 0.14+", "HTTP/1.1", "Performance"],
+      "rawPath": "posts/mercury-server-zig-http11.md"
+    },
+    {
+      "slug": "grit-engine-webgl2-realtime",
+      "title": "GRIT Engine: simulação de partículas WebGL2 em alta escala",
+      "excerpt": "Estratégias de spatial hashing, instancing GPU e controle de budget adaptativo em tempo real.",
+      "project": "GRIT Engine",
+      "readingTime": "6 min",
+      "publishedAt": "2026-04-09",
+      "featured": false,
+      "tags": ["WebGL2", "GPU Instancing", "Realtime"],
+      "rawPath": "posts/grit-engine-webgl2-realtime.md"
+    },
+    {
+      "slug": "airport-bus-phoenix-realtime",
+      "title": "Airport Bus: operações aeroportuárias realtime com Phoenix e Vue",
+      "excerpt": "Autenticação stateless, contexto Ops e sincronização de UI sem refresh via Channels.",
+      "project": "Airport Bus",
+      "readingTime": "6 min",
+      "publishedAt": "2026-04-09",
+      "featured": false,
+      "tags": ["Phoenix", "Vue 3", "Ops Realtime"],
+      "rawPath": "posts/airport-bus-phoenix-realtime.md"
+    }
+  ]
+}
